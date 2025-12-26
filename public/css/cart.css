@@ -1,0 +1,329 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* =========================
+   AI-SCREAM THEME
+========================= */
+:root{
+  --bg:#FAF6F0;
+  --card:#FFFDF9;
+  --border:#EADDCB;
+
+  --text:#3E3A35;
+  --muted:#7E6E61;
+
+  --brand:#5C4033;         /* dark brown */
+  --brand-2:#A47551;       /* caramel */
+  --brand-2-hover:#8C6441;
+
+  --success:#5C4033;
+  --success-hover:#3E2F26;
+
+  --danger:#B45309;
+  --danger-hover:#92400E;
+
+  --radius:16px;
+  --radius-lg:22px;
+
+  --shadow:0 6px 18px rgba(0,0,0,0.07);
+  --shadow-hover:0 10px 28px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   BASE
+========================= */
+body{
+  font-family:'Poppins', sans-serif;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(234,221,203,0.55), transparent 48%),
+    radial-gradient(circle at 82% 28%, rgba(216,195,165,0.50), transparent 55%),
+    var(--bg);
+  margin:0;
+  padding:0;
+  color:var(--text);
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.cart-container{
+  width:92%;
+  max-width:1200px;
+  margin:32px auto;
+  padding:0;
+}
+
+/* =========================
+   CARD
+========================= */
+.cart-wrapper{
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(10px);
+  border-radius:var(--radius-lg);
+  border:1px solid var(--border);
+  padding:22px;
+  box-shadow:var(--shadow);
+  transition:.25s ease;
+}
+
+.cart-wrapper:hover{
+  box-shadow:var(--shadow-hover);
+}
+
+/* =========================
+   HEADER
+========================= */
+.cart-header{
+  text-align:center;
+  margin-bottom:18px;
+}
+
+.cart-header h2{
+  font-size:26px;
+  margin:0;
+  font-weight:900;
+  color:var(--brand);
+}
+
+.cart-sub{
+  font-size:14px;
+  color:var(--muted);
+  margin-top:4px;
+  font-weight:600;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+.empty-message{
+  text-align:center;
+  color:var(--muted);
+  font-size:15px;
+  padding:26px;
+  border:1px dashed rgba(92,64,51,0.35);
+  border-radius:var(--radius-lg);
+  background:rgba(255,255,255,0.70);
+  box-shadow:var(--shadow);
+}
+
+/* =========================
+   TABLE
+========================= */
+.cart-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.cart-table th{
+  text-align:left;
+  font-size:12px;
+  font-weight:900;
+  color:rgba(92,64,51,0.85);
+  padding:14px;
+  border-bottom:1px solid rgba(0,0,0,0.06);
+  text-transform:uppercase;
+  letter-spacing:.4px;
+  background:rgba(255,255,255,0.55);
+}
+
+.cart-table td{
+  padding:14px;
+  border-bottom:1px solid rgba(0,0,0,0.06);
+  vertical-align:middle;
+  font-size:14px;
+}
+
+.cart-table tbody tr{
+  transition:.2s ease;
+}
+
+.cart-table tbody tr:hover{
+  background:rgba(234,221,203,0.35);
+}
+
+/* =========================
+   PRODUCT
+========================= */
+.product-info{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.product-info img{
+  width:64px;
+  height:64px;
+  border-radius:14px;
+  object-fit:cover;
+  border:1px solid var(--border);
+  background:#fff;
+}
+
+.product-name{
+  font-weight:700;
+  font-size:14px;
+  color:var(--brand);
+}
+
+/* =========================
+   QUANTITY
+========================= */
+.qty-form{
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.qty-form input{
+  width:64px;
+  padding:9px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  text-align:center;
+  font-size:14px;
+  font-weight:600;
+  background:#fff;
+}
+
+.qty-form button{
+  padding:9px 14px;
+  border-radius:999px;
+  border:1px solid var(--brand-2);
+  background:transparent;
+  color:var(--brand-2);
+  font-size:13px;
+  font-weight:800;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.qty-form button:hover{
+  background:var(--brand-2);
+  color:#fff;
+}
+
+/* =========================
+   DELETE
+========================= */
+.btn-delete{
+  padding:9px 14px;
+  border-radius:999px;
+  border:1px solid var(--danger);
+  background:transparent;
+  color:var(--danger);
+  font-size:13px;
+  font-weight:800;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.btn-delete:hover{
+  background:var(--danger);
+  color:#fff;
+}
+
+/* =========================
+   TOTAL
+========================= */
+.cart-total{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:22px;
+  padding-top:16px;
+  border-top:1px solid rgba(0,0,0,0.08);
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.cart-total h3{
+  margin:0;
+  font-size:18px;
+  font-weight:900;
+  color:var(--brand);
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.cart-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.btn-continue,
+.btn-checkout,
+.btn-clear-all{
+  padding:11px 18px;
+  border-radius:999px;
+  font-size:14px;
+  font-weight:900;
+  text-decoration:none;
+  cursor:pointer;
+  transition:.2s;
+  border:1px solid rgba(0,0,0,0.10);
+  background:rgba(255,255,255,0.70);
+  color:var(--brand);
+}
+
+/* Primary */
+.btn-checkout{
+  background:var(--brand-2);
+  color:#fff;
+  border-color:var(--brand-2);
+}
+.btn-checkout:hover{
+  background:var(--brand-2-hover);
+}
+
+/* Secondary */
+.btn-continue:hover{
+  background:rgba(255,255,255,0.92);
+}
+
+/* Danger */
+.btn-clear-all{
+  color:var(--danger);
+  border-color:var(--danger);
+}
+.btn-clear-all:hover{
+  background:var(--danger);
+  color:#fff;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width:768px){
+  .cart-table th{ display:none; }
+
+  .cart-table,
+  .cart-table tbody,
+  .cart-table tr,
+  .cart-table td{
+    display:block;
+    width:100%;
+  }
+
+  .cart-table tr{
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    margin-bottom:14px;
+    padding:14px;
+    background:rgba(255,255,255,0.75);
+  }
+
+  .cart-table td{
+    border:none;
+    padding:8px 0;
+  }
+
+  .cart-table td::before{
+    content:attr(data-label);
+    font-size:12px;
+    font-weight:800;
+    color:var(--muted);
+    display:block;
+    margin-bottom:4px;
+  }
+}

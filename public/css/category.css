@@ -1,0 +1,335 @@
+:root{
+  --pink:#F6C6D6;
+  --green:#BFE9D7;
+
+  --bg:#FCFCFD;
+  --card:#FFFFFF;
+  --text:#141414;
+  --muted:#6B7280;
+
+  --border:rgba(20,20,20,0.10);
+  --border-soft:rgba(20,20,20,0.06);
+
+  --radius:18px;
+  --shadow:0 12px 32px rgba(20,20,20,0.06);
+  --shadow-hover:0 16px 44px rgba(20,20,20,0.10);
+}
+
+body{
+  background:
+    radial-gradient(circle at 18% 22%, rgba(246,198,214,0.18), transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(191,233,215,0.22), transparent 50%),
+    var(--bg);
+  color: var(--text);
+}
+
+.page-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:14px;
+}
+
+.page-title{
+  margin:0;
+  font-weight:950;
+  color:var(--text);
+  letter-spacing:0.2px;
+}
+
+.page-sub{
+  margin:6px 0 0;
+  font-size:13px;
+  color:var(--muted);
+}
+
+.btn-primary{
+  background:rgba(191,233,215,0.60);
+  color:var(--text);
+  border:1px solid rgba(20,20,20,0.08);
+  padding:10px 14px;
+  border-radius:999px;
+  font-weight:950;
+  cursor:pointer;
+  transition:transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-primary:hover{
+  background:rgba(191,233,215,0.75);
+  transform:translateY(-1px);
+}
+
+.btn-secondary{
+  background:#fff;
+  color:rgba(20,20,20,0.85);
+  border:1px solid rgba(20,20,20,0.10);
+  padding:10px 14px;
+  border-radius:999px;
+  font-weight:950;
+  cursor:pointer;
+  transition:transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-secondary:hover{
+  background:rgba(20,20,20,0.03);
+  transform:translateY(-1px);
+}
+
+.page-wrap{
+  max-width:1240px;
+  margin:18px auto;
+  padding:0 18px 24px;
+}
+
+.panel{
+  background:rgba(255,255,255,0.85);
+  backdrop-filter:blur(10px);
+  border:1px solid var(--border-soft);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:16px;
+}
+
+.panel-top h3{
+  margin:0;
+  font-weight:950;
+  color:var(--text);
+  font-size:16px;
+}
+
+.panel-top p{
+  margin:6px 0 14px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.table-wrap{
+  overflow-x:auto;
+}
+
+.dt-table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  border:1px solid rgba(20,20,20,0.06);
+  border-radius:14px;
+  overflow:hidden;
+  background:rgba(255,255,255,0.85);
+}
+
+.dt-table thead th{
+  background:rgba(20,20,20,0.03);
+  color:rgba(20,20,20,0.70);
+  padding:12px;
+  text-align:left;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:0.35px;
+  border-bottom:1px solid rgba(20,20,20,0.06);
+  white-space:nowrap;
+}
+
+.dt-table tbody td{
+  padding:12px;
+  border-bottom:1px solid rgba(20,20,20,0.06);
+  color:rgba(20,20,20,0.86);
+  font-size:14px;
+  vertical-align:middle;
+}
+
+.dt-table tbody tr:hover{
+  background:rgba(191,233,215,0.14);
+}
+
+.button-group{
+  display:flex;
+  gap:8px;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+}
+
+.btn-edit{
+  background:rgba(191,233,215,0.55);
+  color:var(--text);
+  border:1px solid rgba(20,20,20,0.08);
+  padding:8px 12px;
+  border-radius:999px;
+  font-weight:950;
+  cursor:pointer;
+  transition:transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-delete{
+  background:rgba(246,198,214,0.55);
+  color:var(--text);
+  border:1px solid rgba(20,20,20,0.08);
+  padding:8px 12px;
+  border-radius:999px;
+  font-weight:950;
+  cursor:pointer;
+  transition:transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-edit:hover{
+  background:rgba(191,233,215,0.72);
+  transform:translateY(-1px);
+}
+
+.btn-delete:hover{
+  background:rgba(246,198,214,0.72);
+  transform:translateY(-1px);
+}
+
+.modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(17,17,17,0.55);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+  padding:18px;
+}
+
+.hidden{
+  display:none;
+}
+
+.modal-box{
+  width:min(650px, 96vw);
+  background:rgba(255,255,255,0.92);
+  backdrop-filter:blur(10px);
+  border-radius:18px;
+  box-shadow:0 22px 55px rgba(0,0,0,0.30);
+  overflow:hidden;
+  border:1px solid rgba(20,20,20,0.08);
+}
+
+.modal-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 16px;
+  background:rgba(246,198,214,0.35);
+  color:var(--text);
+  border-bottom:1px solid rgba(20,20,20,0.06);
+}
+
+.modal-top h3{
+  margin:0;
+  font-weight:950;
+}
+
+.modal-close{
+  background:rgba(255,255,255,0.85);
+  border:1px solid rgba(20,20,20,0.10);
+  color:var(--text);
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  font-size:18px;
+  cursor:pointer;
+  transition:transform 0.15s ease, background 0.15s ease;
+}
+
+.modal-close:hover{
+  background:#fff;
+  transform:translateY(-1px);
+}
+
+.modal-body{
+  padding:16px;
+}
+
+.form-grid{
+  display:grid;
+  gap:12px;
+}
+
+.form-group label{
+  display:block;
+  font-weight:950;
+  font-size:13px;
+  color:rgba(20,20,20,0.70);
+  margin-bottom:6px;
+}
+
+.form-group input,
+.form-group textarea{
+  width:100%;
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid rgba(20,20,20,0.10);
+  outline:none;
+  background:rgba(255,255,255,0.90);
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+  border-color:rgba(20,20,20,0.14);
+  box-shadow:0 0 0 4px rgba(191,233,215,0.40);
+}
+
+.modal-actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+  margin-top:6px;
+}
+
+.dataTables_wrapper .dataTables_filter input{
+  border:1px solid rgba(20,20,20,0.10);
+  border-radius:999px;
+  padding:8px 12px;
+  margin-left:8px;
+  outline:none;
+  background:rgba(255,255,255,0.90);
+}
+
+.dataTables_wrapper .dataTables_filter input:focus{
+  border-color:rgba(20,20,20,0.14);
+  box-shadow:0 0 0 4px rgba(246,198,214,0.30);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button{
+  background:#fff;
+  border:1px solid rgba(20,20,20,0.10);
+  border-radius:999px;
+  padding:8px 12px;
+  margin:0 3px;
+  color:rgba(20,20,20,0.80) !important;
+  font-weight:950;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover{
+  background:rgba(191,233,215,0.55);
+  color:var(--text) !important;
+  border-color:rgba(20,20,20,0.08);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current{
+  background:rgba(246,198,214,0.55) !important;
+  color:var(--text) !important;
+  border-color:rgba(20,20,20,0.08);
+}
+
+.status-badge{
+  display:inline-flex;
+  align-items:center;
+  padding:6px 10px;
+  border-radius:999px;
+  font-weight:950;
+  font-size:12px;
+  letter-spacing:.3px;
+  border:1px solid rgba(20,20,20,0.08);
+}
+
+.status-active{
+  background:rgba(191,233,215,0.55);
+  color:rgba(20,20,20,0.90);
+}
+
+.status-inactive{
+  background:rgba(246,198,214,0.45);
+  color:rgba(20,20,20,0.90);
+}

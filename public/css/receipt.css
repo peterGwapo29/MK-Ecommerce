@@ -1,0 +1,160 @@
+:root{
+  --pink:#F6C6D6;
+  --green:#BFE9D7;
+
+  --bg:#FCFCFD;
+  --card:#FFFFFF;
+  --text:#141414;
+  --muted:#6B7280;
+
+  --border:rgba(20,20,20,0.10);
+  --border-soft:rgba(20,20,20,0.06);
+
+  --radius:18px;
+  --shadow:0 12px 32px rgba(20,20,20,0.06);
+  --shadow-hover:0 16px 44px rgba(20,20,20,0.10);
+}
+
+body{
+  background:
+    radial-gradient(circle at 18% 22%, rgba(246,198,214,0.18), transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(191,233,215,0.22), transparent 50%),
+    var(--bg);
+  color: var(--text);
+}
+
+.receipt-page{
+  max-width:900px;
+  margin:30px auto;
+  padding:0 16px 24px;
+}
+
+.receipt-card{
+  background:rgba(255,255,255,0.85);
+  backdrop-filter:blur(10px);
+  border:1px solid var(--border-soft);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow:var(--shadow);
+}
+
+.receipt-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:12px;
+  padding-bottom:14px;
+  border-bottom:1px solid rgba(20,20,20,0.06);
+}
+
+.receipt-top h2{
+  margin:0;
+  font-size:24px;
+  font-weight:950;
+  letter-spacing:.2px;
+}
+
+.sub{
+  margin:6px 0 0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.receipt-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:14px;
+  margin-top:14px;
+}
+
+.receipt-box{
+  border:1px solid rgba(20,20,20,0.06);
+  border-radius:16px;
+  padding:14px;
+  background:rgba(255,255,255,0.70);
+}
+
+.receipt-box h4{
+  margin:0 0 10px;
+  font-size:16px;
+  font-weight:950;
+  color:rgba(20,20,20,0.85);
+}
+
+.receipt-box p{
+  margin:8px 0;
+  font-size:14px;
+  color:rgba(20,20,20,0.80);
+}
+
+.receipt-actions{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid rgba(20,20,20,0.08);
+  font-weight:950;
+  font-size:12px;
+  letter-spacing:.5px;
+}
+
+.badge.pending{
+  background:rgba(246,198,214,0.35);
+  color:rgba(20,20,20,0.85);
+}
+
+.badge.paid{
+  background:rgba(191,233,215,0.55);
+  color:rgba(20,20,20,0.90);
+}
+
+.btn-primary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 14px;
+  border-radius:999px;
+  background:rgba(191,233,215,0.60);
+  color:var(--text);
+  text-decoration:none;
+  font-weight:950;
+  text-align:center;
+  border:1px solid rgba(20,20,20,0.08);
+  transition:transform .15s ease, background .15s ease;
+}
+
+.btn-primary:hover{
+  background:rgba(191,233,215,0.75);
+  transform:translateY(-1px);
+}
+
+.btn-outline{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 14px;
+  border-radius:999px;
+  border:1px solid rgba(20,20,20,0.10);
+  background:rgba(255,255,255,0.85);
+  color:var(--text);
+  text-decoration:none;
+  font-weight:950;
+  text-align:center;
+  transition:transform .15s ease, background .15s ease;
+}
+
+.btn-outline:hover{
+  background:#fff;
+  transform:translateY(-1px);
+}
+
+@media (max-width:800px){
+  .receipt-grid{grid-template-columns:1fr;}
+}

@@ -1,0 +1,238 @@
+/* =========================
+   AI-SCREAM (WELCOME) THEME
+========================= */
+:root{
+  --bg:#FAF6F0;
+  --surface:#FFFDF9;
+  --surface-2:#FFFFFF;
+
+  --text:#3E3A35;
+  --muted:#7E6E61;
+
+  --brand:#5C4033;        /* dark brown */
+  --brand-2:#A47551;      /* caramel */
+  --brand-2-hover:#8C6441;
+
+  --line:#EADDCB;
+
+  --radius:16px;
+  --radius-lg:22px;
+
+  --shadow:0 6px 18px rgba(0,0,0,0.07);
+  --shadow-hover:0 10px 28px rgba(0,0,0,0.12);
+}
+
+body{
+  margin:0;
+  color:var(--text);
+  background:
+    radial-gradient(circle at 18% 22%, rgba(234,221,203,0.55), transparent 48%),
+    radial-gradient(circle at 82% 28%, rgba(216,195,165,0.50), transparent 55%),
+    var(--bg);
+  font-family:"Poppins", sans-serif;
+}
+
+/* =========================
+   PAGE WRAP
+========================= */
+.orders-page{
+  width:92%;
+  max-width:1200px;
+  margin:26px auto;
+  padding:0 0 28px;
+}
+
+/* =========================
+   HEADER
+========================= */
+.orders-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:14px;
+  margin-bottom:14px;
+}
+
+.orders-header h2{
+  margin:0;
+  font-size:28px;
+  font-weight:900;
+  letter-spacing:.2px;
+  color:var(--brand);
+}
+
+.sub{
+  margin:6px 0 0;
+  color:var(--muted);
+  font-size:14px;
+  font-weight:600;
+}
+
+@media (max-width:900px){
+  .orders-header{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+
+/* =========================
+   CARD (WELCOME STYLE)
+========================= */
+.orders-card{
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(10px);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:.25s ease;
+}
+
+.orders-card:hover{
+  box-shadow:var(--shadow-hover);
+}
+
+/* =========================
+   TABLE
+========================= */
+.orders-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.orders-table th,
+.orders-table td{
+  padding:14px 14px;
+  border-bottom:1px solid rgba(0,0,0,0.06);
+  text-align:left;
+  font-size:14px;
+}
+
+.orders-table th{
+  background:rgba(255,255,255,0.55);
+  color:rgba(92,64,51,0.85);
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.35px;
+  font-size:12px;
+  border-bottom:1px solid rgba(0,0,0,0.06);
+}
+
+.orders-table tbody tr{
+  transition:.2s ease;
+}
+
+.orders-table tbody tr:hover{
+  background:rgba(234,221,203,0.35);
+}
+
+.mono{
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+.bold{ font-weight:900; }
+
+/* =========================
+   BADGES (WELCOME COLORS)
+========================= */
+.badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid rgba(0,0,0,0.08);
+  font-weight:900;
+  font-size:12px;
+  letter-spacing:.4px;
+}
+
+.badge.pending{
+  background:rgba(164,117,81,0.18);
+  color:rgba(92,64,51,0.95);
+  border-color:rgba(164,117,81,0.22);
+}
+
+.badge.paid{
+  background:rgba(92,64,51,0.14);
+  color:rgba(92,64,51,0.95);
+  border-color:rgba(92,64,51,0.18);
+}
+
+/* =========================
+   BUTTONS (WELCOME STYLE)
+========================= */
+.btn-view,
+.btn-outline{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:10px 14px;
+  border-radius:999px;
+  border:1px solid rgba(0,0,0,0.10);
+  background:rgba(255,255,255,0.70);
+  color:var(--brand);
+  text-decoration:none;
+  font-weight:900;
+  transition:transform .15s ease, background .15s ease;
+}
+
+.btn-view:hover,
+.btn-outline:hover{
+  background:rgba(255,255,255,0.92);
+  transform:translateY(-1px);
+}
+
+.btn-primary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 14px;
+  border-radius:999px;
+  background:var(--brand-2);
+  color:#fff;
+  text-decoration:none;
+  font-weight:900;
+  border:1px solid rgba(0,0,0,0.08);
+  transition:transform .15s ease, background .15s ease;
+}
+
+.btn-primary:hover{
+  background:var(--brand-2-hover);
+  transform:translateY(-1px);
+}
+
+/* =========================
+   EMPTY STATE (WELCOME STYLE)
+========================= */
+.empty-box{
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(10px);
+  border:1px dashed rgba(92,64,51,0.30);
+  border-radius:var(--radius-lg);
+  padding:28px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+
+.empty-box h3{
+  margin:0 0 8px;
+  font-weight:900;
+  color:var(--brand);
+}
+
+.empty-box p{
+  margin:0 0 14px;
+  color:var(--muted);
+  font-weight:600;
+}
+
+/* =========================
+   RESPONSIVE COLUMN HIDE
+========================= */
+@media (max-width:900px){
+  .orders-table th:nth-child(4),
+  .orders-table td:nth-child(4){
+    display:none;
+  }
+}
